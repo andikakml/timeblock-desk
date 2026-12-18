@@ -4,11 +4,16 @@
 
 ### Aplikasi Web Weekly Time-Blocking Planner yang Tenang, Modern, dan 100% Client-Side
 
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-TIMEBLOCK--DESK.VERCEL.APP-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://timeblock-desk.vercel.app)
 ![React](https://img.shields.io/badge/REACT-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/VITE-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-V4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Lucide Icons](https://img.shields.io/badge/LUCIDE-ICONS-18181B?style=for-the-badge&logo=lucide&logoColor=white)
+
+<br />
+
+**[Coba langsung di sini → https://timeblock-desk.vercel.app](https://timeblock-desk.vercel.app)**
 
 </div>
 
